@@ -2,6 +2,13 @@
 
 [English](./README_EN.md) | 简体中文
 
+<p align="center">
+  <img src="./assets/teaser.jpg" alt="Gemini 哈基米指挥官骑乘 GPT/Codex 赛博巨龙率领龙群并行施工" width="100%" />
+</p>
+<p align="center">
+  <em>🐱 哈基米（Gemini）当轻量总指挥，🐉 骑乘赛博巨龙（GPT / Codex CLI）率领龙群并行施工，把 Antigravity 额度留给最关键的决策。</em>
+</p>
+
 > 用本机 **OpenAI Codex CLI** 替代 Google Antigravity 原生蜂群（`/swarm`）与重度 Subagent 执行，大幅节省 Antigravity 额度，同时保留完整的蜂群协作协议、可视化看板与左侧栏原生嵌入体验。
 
 ---
