@@ -3,10 +3,10 @@
 English | [简体中文](./README.md)
 
 <p align="center">
-  <img src="./assets/teaser.jpg" alt="Gemini cyber-cat commander riding a GPT/Codex cyber-dragon swarm" width="100%" />
+  <img src="./assets/teaser.jpg" alt="3:1 Chibi Gemini star-cat girl riding chibi ChatGPT white dragon girl with mini white dragon Swarm workers in a bright code factory" width="100%" />
 </p>
 <p align="center">
-  <em>🐱 Gemini ("Hajimi" cat) as the lightweight coordinator riding 🐉 GPT / Codex CLI cyber-dragons to execute heavy swarm & subagent work locally.</em>
+  <em>🐱 Chibi Gemini ("Hajimi" star-cat girl) as the lightweight coordinator riding 🐉 Chibi GPT / Codex white dragon girl & her mini dragon Swarm workers in a local code factory.</em>
 </p>
 
 > Replace Google Antigravity's native Swarm (`/swarm`) workers and heavy subagents with your local **OpenAI Codex CLI** — drastically saving Antigravity quota while keeping full multi-agent orchestration, Git worktree isolation, and a native Left-Sidebar visual dashboard.
