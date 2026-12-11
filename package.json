@@ -1,0 +1,27 @@
+{
+  "name": "antigravity-codex-swarm",
+  "version": "1.3.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Dual-mode local Codex CLI orchestrator & Left-Sidebar Swarm/Subagent Dashboard plugin for Google Antigravity",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/binwu417/antigravity-codex-swarm.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build:ui": "node scripts/build-ui.mjs",
+    "postinstall": "node scripts/build-ui.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^2.0.0",
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

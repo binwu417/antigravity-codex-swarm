@@ -1,0 +1,18 @@
+{
+  "name": "codex-swarm",
+  "displayName": "Codex Swarm",
+  "version": "1.3.0",
+  "author": {
+    "name": "binwu417",
+    "url": "https://github.com/binwu417"
+  },
+  "homepage": "https://github.com/binwu417/antigravity-codex-swarm",
+  "repository": "https://github.com/binwu417/antigravity-codex-swarm",
+  "description": "Dual-mode local Codex CLI orchestrator for Antigravity: (1) codex-swarm multi-agent Swarm collaboration with shared board, worktrees & Hive/Graph replay, and (2) codex-subagent lightweight standalone subagents. Unified Left Sidebar & Side-Pane dashboard tracks all conversations, runs, logs, diffs, and live Codex remaining quota.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "用 codex-swarm 蜂群模式并行拆解并完成当前任务",
+    "用 codex-subagent 派一个本机 Codex Subagent 帮我排查并修复问题",
+    "打开左侧栏 Codex Swarm 看板查看所有对话的蜂群、Subagent 与剩余额度"
+  ]
+}

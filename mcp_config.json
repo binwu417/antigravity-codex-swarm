@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "codex_swarm": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/mcp/server.mjs"
+      ],
+      "env": {
+        "PLUGIN_DATA": "${PLUGIN_DATA}",
+        "CODEX_SWARM_MAX_CONCURRENT": "4"
+      }
+    }
+  }
+}
